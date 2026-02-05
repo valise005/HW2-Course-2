@@ -7,6 +7,11 @@ header {
 }
 nav {
     background-color: lightblue;
+    display: inline-block;
+    width: 80%;
+}
+nav img {
+    width: 10%;
 }
 main {
     background-color: lightgray;
@@ -15,11 +20,11 @@ main {
 footer {
     background-color: antiquewhite;
 }
-li {
+/* li {
     display: inline;
     width: 50%;
     margin-right: 50px;
-}
+} */
 h1 {
     text-align: center;
     font-family: cursive;
@@ -27,4 +32,19 @@ h1 {
 }
 p {
     line-height: small;
+}
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-evenly;
+    align-items: anchor-center;
+    row-gap: 20px;
+}
+.grid img {
+    width: 100%;
+}
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
 }
